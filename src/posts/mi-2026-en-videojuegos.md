@@ -8,7 +8,7 @@ Como hice el año pasado, me gustaría repasar algunos de los juegos que he prob
 
 ## Nostalgiamaxxing y adultingmogged
 
-![Baldur's Gate III](../images/baldurs-gate-3.webp)
+![Baldur's Gate III](../images/baldurs-gate-3.jpg)
 
 En un mal momento de hace unos años se me calentó la cabeza y me compré el **Baldur's Gate 3**. Fue un capricho de esos que se da uno a modo de compensación, pero también un guiño a mi yo adolescente, que pasaba horas encerrado en su cuarto quemando las dos primeras entregas de la saga. Y ahí se quedó el juego cogiendo polvo con sus extras horrorosos porque me di cuenta al recibirlo de que se trata de una obra potencialmente incompatible con la vida adulta y la paternidad. Pero el año pasado, repasando el backlog, decidí liarme la manta a la cabeza: lo empezaría el día de Reyes y ya veríamos hasta dónde llegaba. Si me lo pasaba: bien. Si me estampaba en el proceso: _fuck it_.
 
